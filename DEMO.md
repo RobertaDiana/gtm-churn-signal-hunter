@@ -8,6 +8,8 @@ The organizer presents this repository for you, in 2 minutes, without having see
 
 **Track:** custom
 
+**Scope sentence:** Given `demo/input/request.md`, `$competitive-feature-matrix` produces a Markdown competitive matrix with first-party sources, retrieval dates, evidence classifications, confidence, and limitations while never treating unclear evidence as absence or declaring a winning competitor.
+
 **Who has the problem:** A product-marketing lead at a B2B SaaS company scaling its go-to-market motion.
 
 **The job this skill does:** It analyzes named competitors and public positioning to produce an evidence-audited competitive feature matrix with observed patterns, differentiated territory, whitespace evidence, and limitations.
@@ -25,9 +27,9 @@ The organizer presents this repository for you, in 2 minutes, without having see
 
 **Result:** A product-marketing lead can inspect repeated positioning, observed differentiation, evidence-supported whitespace, and claims that still need validation.
 
-**Evidence:** The output has Yes/No/Unclear determinations, the four required evidence sections, source URLs with retrieval dates, score rationales, product-marketing implications, and explicit limitations.
+**Evidence:** The fallback has Yes/No/Unclear determinations, the four required evidence sections, source URLs with retrieval dates, score rationales, product-marketing implications, and explicit limitations. A fresh Codex run is required to confirm the live output after the latest edits.
 
-**Fallback output was produced:** 2026-08-28 from official Asana, Atlassian, Linear, ClickUp, and monday.com feature and pricing pages fetched for this repository.
+**Fallback output was produced:** 2026-08-28 from official Asana, Atlassian, Linear, ClickUp, and monday.com feature pages and documentation fetched for this repository. It is a fallback, not a newly observed Codex run.
 
 ## Evals — 10 seconds
 
