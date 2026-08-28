@@ -1,6 +1,6 @@
 # Competitive feature matrix: project-management sample
 
-**Product-marketing context:** A product-marketing lead at a B2B SaaS company is analyzing how named competitors publicly position capabilities for product, marketing, and customer-success audiences.
+**Product-marketing context:** A product-marketing lead at a B2B SaaS company scaling its go-to-market motion is analyzing how named work-management competitors publicly position core capabilities.
 
 **Research status:** Live public, first-party web research completed on **2026-08-28**. Stars assess analytical relevance in this sample; they are not competitor rankings.
 
@@ -28,6 +28,8 @@
 | reporting | Yes [A2] — ★★★★☆ | Yes [J3] — ★★★★★ | Yes [L4] — ★★★☆☆ | Yes [C3] — ★★★★☆ | Yes [M1] — ★★★★☆ |
 | integrations and extensibility | Yes [A3] — ★★★★☆ | Yes [J4] — ★★★★★ | Yes [L5] — ★★★☆☆ | Yes [C1] — ★★★★★ | Yes [M1] — ★★★★☆ |
 | **Publicly emphasized use case** | Broad cross-functional coordination | Engineering-led Agile delivery | Product-development teams | Flexible work consolidation | Configurable business operations |
+
+**Score rationale:** Stars are a context-specific interpretation of how prominently and specifically a vendor publicly connects the documented capability to GTM-relevant work: `★★★★★` is an explicit, central positioning signal; `★★★☆☆` is documented but more narrowly framed or less prominent in the reviewed source. They do not measure product quality, completeness, or market rank.
 
 ## CATEGORY PATTERNS
 
@@ -63,20 +65,20 @@ Each retained feature has at least three clear documented `Yes` determinations i
 
 All sources below are public first-party pages retrieved **2026-08-28**.
 
-- [A1] Asana, [Pricing](https://asana.com/pricing) — task/project views, goals, portfolios, plan comparison, and integrations.
-- [A2] Asana, [AI workflow automation](https://asana.com/features/workflow-automation) — rules, forms, workflows, and reporting dashboards.
-- [A3] Asana, [Features](https://asana.com/features) — integrations and APIs.
-- [J1] Atlassian, [Agile tools for software teams](https://www.atlassian.com/software/jira/agile) — Agile boards, backlogs, roadmaps, reports, integrations, Scrum, and Kanban.
-- [J2] Atlassian, [Jira products](https://www.atlassian.com/jira) — automation and cross-team reporting.
-- [J3] Atlassian, [Reporting in Jira](https://www.atlassian.com/software/jira/features/reports) — reports and dashboards.
-- [J4] Atlassian, [Jira integrations overview](https://www.atlassian.com/software/jira/guides/integrations/overview) — Marketplace apps and extensibility.
-- [L1] Linear, [Features](https://linear.app/features) — projects, initiatives, issue tracking, cycle planning, and Insights.
-- [L3] Linear, [GitHub integration](https://linear.app/docs/github-integration) — workflow automation from PR and commit activity.
-- [L4] Linear, [Insights](https://linear.app/docs/insights) — analytics, charts, and data export.
-- [L5] Linear, [Integration directory](https://linear.app/docs/integration-directory) — API and third-party integrations.
-- [C1] ClickUp, [Features](https://clickup.com/features) — tasks, automations, dashboards, and connected tools.
-- [C3] ClickUp, [Dashboards](https://clickup.com/features/dashboards) — reporting capabilities.
-- [M1] monday.com, [Capabilities](https://monday.com/capabilities) — projects, dashboards, integrations, automations, and reporting.
+- [A1] Asana, [Features](https://asana.com/features) — tasks, projects, views, goals, reporting, workflow rules, and integrations.
+- [A2] Asana, [Goals and reporting](https://asana.com/features/goals-reporting) — linked goals, real-time reporting, portfolios, and workflow automation.
+- [A3] Asana, [Features](https://asana.com/features) — integrations across hundreds of connected tools.
+- [J1] Atlassian, [Jira features](https://www.atlassian.com/software/jira/features) — task planning, views, workflow configuration, reports, and integrations.
+- [J2] Atlassian, [Jira features](https://www.atlassian.com/software/jira/features) — custom automations and configurable workflows.
+- [J3] Atlassian, [Jira pricing](https://www.atlassian.com/software/jira/pricing) — reports, dashboards, and automation plan limits.
+- [J4] Atlassian, [Jira features](https://www.atlassian.com/software/jira/features) — rich APIs and 3,000+ Marketplace integrations (vendor-stated).
+- [L1] Linear, [Features](https://linear.app/features) — issue tracking, projects, initiatives, and cycle planning.
+- [L3] Linear, [Build](https://linear.app/build) — cycle planning and documented GitHub automation; broader automation coverage was not separately verified.
+- [L4] Linear, [Plan](https://linear.app/plan) — analytics, custom dashboards, and data export.
+- [L5] Linear, [Features](https://linear.app/features) — integrations are named; integration breadth was not independently compared.
+- [C1] ClickUp, [Features](https://clickup.com/features) — tasks, goals, automations, dashboards, and 1,000+ tool connections (vendor-stated).
+- [C3] ClickUp, [Features](https://clickup.com/features) — dashboards, goals, rollups, and reporting claims.
+- [M1] monday.com, [Work management guide](https://support.monday.com/hc/en-us/articles/115005305649-Get-started-with-monday-work-management) — board-based work, dashboards, automations, integrations, and portfolio oversight.
 
 ## Limitations
 
