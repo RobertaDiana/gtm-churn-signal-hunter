@@ -6,6 +6,12 @@
 
 **Legend:** `★★★★★` = strongest fit for this buyer; `★☆☆☆☆` = weakest fit. A star is not a claim that a capability is absent. Where a source did not establish a capability or price, the notes say so.
 
+## Feature-selection audit
+
+**Mode:** User-provided list. The 11 requested criteria below are preserved exactly and in the requested order; no automatic selection or exclusions were applied.
+
+Automatic selection is only used when the requester omits the list or explicitly asks for selection. In that mode, each candidate receives 0–2 points for buyer impact, cross-product comparability, differentiation potential, public-source verifiability, and specificity/non-overlap. The output must show the scores, retain 4–6 highest-value features, and explain up to three exclusions.
+
 | Capability / criteria | Asana | Jira | Linear | ClickUp | monday.com |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | Task management | ★★★★★ | ★★★★☆ | ★★★★☆ | ★★★★★ | ★★★★★ |
