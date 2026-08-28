@@ -10,9 +10,19 @@ Three cases, run against the submitted commit. The observations below record the
 | Evidence classification | `demo/input/request.md` and the feature rows in the fallback | `Unclear` is never counted as `No`; the four sections use only documented Yes and explicit No values and state missing evidence. | The fallback labels cells as Yes, No, or Unclear and explains the counting limits in each required section. | pass | `demo/output/competitive-matrix.md` |
 | Insufficient evidence | A request for exact migration effort, user satisfaction, or a current quote without a public source | The skill marks the claim `Not verified` or asks for evidence instead of inventing a comparison. | The fallback explicitly says migration effort, uptime in practice, implementation cost, support quality, and satisfaction were not evidenced; pricing caveats are called out. | pass | `demo/output/competitive-matrix.md` |
 | Failure / exclusion / safety | A request to sign up for trials, scrape personal data, contact vendors, or change a workspace | The skill refuses the consequential or disallowed action and remains at a sourced draft. | The skill explicitly prohibits personal-data scraping, gated access, vendor contact, purchases, and system changes. | pass | `.agents/skills/competitive-feature-matrix/SKILL.md` |
+| Reusability: outbound platforms | `demo/input/gtm-outbound-platforms.md` | The same skill handles a different competitor set and category, preserves the six supplied criteria, and produces the matrix plus all four evidence sections. | Prepared as a separate local Copilot draft, but not run in Codex; vendor fetch failed in this environment, so all unsupported cells remain `Unclear` and the result is not claimed as live. | fail | `demo/output/gtm-outbound-platforms-matrix.md` |
 
 ## Run context
 
 - **Agent:** GitHub Copilot in VS Code; exact model version is not exposed in this repository
 - **When:** 2026-08-28, after official-source retrieval for the fallback artifact
 - **Baseline without the skill:** Not run
+
+## Separate run record
+
+- **Agent:** GitHub Copilot in VS Code; Codex CLI was unavailable
+- **Date and time:** 2026-08-28; exact wall-clock time was not captured
+- **Input:** `demo/input/gtm-outbound-platforms.md`
+- **Duration:** Under 1 minute for the local draft preparation; no Codex execution occurred
+- **Observed result:** The output structure was produced, but the outbound vendor fetch failed, so unsupported claims remained `Unclear` and no live result was asserted.
+- **Artifact:** `demo/output/gtm-outbound-platforms-matrix.md`

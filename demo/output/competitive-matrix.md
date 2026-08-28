@@ -14,12 +14,12 @@ Automatic selection is only used when the requester omits the list or explicitly
 
 | Capability / criteria | Asana | Jira | Linear | ClickUp | monday.com |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Task management | Yes - ★★★★★ | Yes - ★★★★☆ | Yes - ★★★★☆ | Yes - ★★★★★ | Yes - ★★★★★ |
-| Project management | Yes - ★★★★★ | Yes - ★★★★★ | Yes - ★★★☆☆ | Yes - ★★★★★ | Yes - ★★★★★ |
-| Agile / Scrum | Yes - ★★★☆☆ | Yes - ★★★★★ | Yes - ★★★★★ | Yes - ★★★★☆ | Unclear - ★★★☆☆ |
-| Automation | Yes - ★★★★☆ | Yes - ★★★★★ | Unclear - ★★★☆☆ | Yes - ★★★★★ | Yes - ★★★★☆ |
-| Reporting | Yes - ★★★★☆ | Yes - ★★★★★ | Yes - ★★★☆☆ | Yes - ★★★★☆ | Yes - ★★★★☆ |
-| Integrations and extensibility | Yes - ★★★★☆ | Yes - ★★★★★ | Yes - ★★★☆☆ | Yes - ★★★★★ | Yes - ★★★★☆ |
+| Task management | Yes [A1] - ★★★★★ | Yes [J1] - ★★★★☆ | Yes [L1] - ★★★★☆ | Yes [C1] - ★★★★★ | Yes [M1] - ★★★★★ |
+| Project management | Yes [A1] - ★★★★★ | Yes [J1] - ★★★★★ | Yes [L1] - ★★★☆☆ | Yes [C1] - ★★★★★ | Yes [M1] - ★★★★★ |
+| Agile / Scrum | Yes [A1] - ★★★☆☆ | Yes [J1] - ★★★★★ | Yes [L1] - ★★★★★ | Yes [C1] - ★★★★☆ | Unclear [M1] - ★★★☆☆ |
+| workflow automation | Yes [A1] - ★★★★☆ | Yes [J1] - ★★★★★ | Unclear [L1] - ★★★☆☆ | Yes [C1] - ★★★★★ | Yes [M1] - ★★★★☆ |
+| Reporting | Yes [A1] - ★★★★☆ | Yes [J1] - ★★★★★ | Yes [L1] - ★★★☆☆ | Yes [C1] - ★★★★☆ | Yes [M1] - ★★★★☆ |
+| Integrations and extensibility | Yes [A1] - ★★★★☆ | Yes [J1] - ★★★★★ | Yes [L1] - ★★★☆☆ | Yes [C1] - ★★★★★ | Yes [M1] - ★★★★☆ |
 | **Best for** | Cross-functional teams | Engineering-led teams | Product and software teams | All-in-one teams | Business operations teams |
 
 The evidence labels are the audit trail: `Yes` means documented support, `No` would mean an explicit documented absence, and `Unclear` means the public evidence is missing, indirect, gated, or ambiguous. The stars remain buyer-fit assessments and do not replace the evidence labels.
@@ -30,8 +30,9 @@ The analyzed sample repeats documented `Yes` evidence for **task management**, *
 
 ## DIFFERENTIATED TERRITORY
 
-- **Agile / Scrum:** documented `Yes` evidence is concentrated in Jira, Linear, and ClickUp in this sample. Asana is not included in this concentrated group, and monday.com is `Unclear`; we cannot conclude that monday.com lacks the feature.
-- **Agile / Scrum:** documented `Yes` evidence is concentrated in Jira, Linear, and ClickUp. monday.com is `Unclear`; we cannot conclude that it lacks the feature.
+None supported by this sample.
+
+The only feature with a concentrated documented `Yes` pattern is not isolated to one or two companies in this sample. Agile / Scrum has documented `Yes` evidence for Jira, Linear, and ClickUp, so it is reported as a category pattern rather than differentiated territory. The remaining rows either repeat across at least three companies or have insufficient evidence.
 
 These are observed evidence territories, not claims of superiority or exclusivity.
 
@@ -77,16 +78,16 @@ This recommendation is an assessment from the stated criteria, not an independen
 
 All sources below were retrieved 2026-08-28.
 
-- Asana, “Work Tracking & Project Management Features”: https://asana.com/features — tasks, views, goals, reporting, rules, AI, integrations, and work-management scope.
-- Asana, “Pricing”: https://asana.com/pricing — plan limits, feature availability, AI/add-ons, and pricing caveats.
-- Atlassian, “Jira project management features”: https://www.atlassian.com/software/jira/features — views, planning, dependencies, Rovo assistance, reports, and integrations.
-- Atlassian, “Jira pricing”: https://www.atlassian.com/software/jira/pricing — published plan prices, user limits, automation limits, storage, AI, and enterprise caveats.
-- Linear, “The system for modern product development”: https://linear.app/features — roadmap-to-release scope, planning, issues, cycles, AI, and Insights.
-- Linear, “Pricing”: https://linear.app/pricing — Free, Basic, Business, Enterprise pricing and plan limits.
-- ClickUp, “Features”: https://clickup.com/features — views, tasks, automation, AI, dashboards, docs, and integrations/API claims.
-- ClickUp, “Pricing”: https://clickup.com/pricing — published plan prices, free limits, AI pricing, and plan-dependent capabilities.
-- monday.com, “Features”: https://monday.com/features — boards, dependencies, dashboards, agents, automation, and work-management scope.
-- monday.com, “Pricing”: https://monday.com/pricing — published seat pricing, plan limits, workflow/action limits, integrations, and API limits.
+- [A1] Asana, “Work Tracking & Project Management Features”: https://asana.com/features — tasks, views, goals, reporting, rules, AI, integrations, and work-management scope.
+- [A2] Asana, “Pricing”: https://asana.com/pricing — plan limits, feature availability, AI/add-ons, and pricing caveats.
+- [J1] Atlassian, “Jira project management features”: https://www.atlassian.com/software/jira/features — views, planning, dependencies, Rovo assistance, reports, and integrations.
+- [J2] Atlassian, “Jira pricing”: https://www.atlassian.com/software/jira/pricing — published plan prices, user limits, automation limits, storage, AI, and enterprise caveats.
+- [L1] Linear, “The system for modern product development”: https://linear.app/features — roadmap-to-release scope, planning, issues, cycles, AI, and Insights.
+- [L2] Linear, “Pricing”: https://linear.app/pricing — Free, Basic, Business, Enterprise pricing and plan limits.
+- [C1] ClickUp, “Features”: https://clickup.com/features — views, tasks, automation, AI, dashboards, docs, and integrations/API claims.
+- [C2] ClickUp, “Pricing”: https://clickup.com/pricing — published plan prices, free limits, AI pricing, and plan-dependent capabilities.
+- [M1] monday.com, “Features”: https://monday.com/features — boards, dependencies, dashboards, agents, automation, and work-management scope.
+- [M2] monday.com, “Pricing”: https://monday.com/pricing — published seat pricing, plan limits, workflow/action limits, integrations, and API limits.
 
 ## Limitations
 
