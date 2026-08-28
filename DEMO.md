@@ -10,7 +10,7 @@ The organizer presents this repository for you, in 2 minutes, without having see
 
 **Who has the problem:** A product-marketing lead at a B2B SaaS company scaling its go-to-market motion.
 
-**The job this skill does:** It transforms named competitors and buying criteria into a verifiable competitive feature matrix with auditable assessments, confidence, observed patterns, and limitations.
+**The job this skill does:** It transforms named competitors and four buying criteria into a verifiable competitive feature matrix with auditable assessments, confidence, observed patterns, and limitations.
 
 **Boundary — what it never does:** It never invents unsupported facts, accesses gated systems, scrapes personal data, contacts vendors, purchases software, or changes a workspace.
 
@@ -18,7 +18,7 @@ The organizer presents this repository for you, in 2 minutes, without having see
 
 1. Codex is open at the repository root.
 2. Paste [`demo/seed-prompt.md`](demo/seed-prompt.md).
-3. Watch for: `demo/output/competitive-matrix.md` being written with a comparison table and source links.
+3. Watch for: `demo/output/competitive-matrix.md` being written within 60 seconds with a comparison table and source links.
 4. If nothing visible after 60 seconds, open the fallback: [`demo/output/competitive-matrix.md`](demo/output/competitive-matrix.md)
 
 ## Show this — 25 seconds

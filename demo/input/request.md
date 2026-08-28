@@ -5,8 +5,6 @@ Create a competitive matrix for a 40-person B2B SaaS company choosing a project-
 Compare **Asana**, **Jira**, **Linear**, **ClickUp**, and **monday.com** on:
 
 - task management;
-- project management;
-- Agile / Scrum;
 - workflow automation;
 - reporting;
 - integrations and extensibility.
