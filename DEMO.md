@@ -4,41 +4,41 @@ The organizer presents this repository for you, in 2 minutes, without having see
 
 ## Say this — 20 seconds
 
-**Team:** TODO
+**Team:** GTM Signal Hunter
 
-**Track:** TODO
+**Track:** custom
 
-**Who has the problem:** TODO one named user role at one kind of company
+**Who has the problem:** A product-marketing or sales-enablement lead at a B2B SaaS company choosing a project-management platform for cross-functional teams.
 
-**The job this skill does:** TODO one sentence
+**The job this skill does:** It turns a buyer's requested comparison of named project-management tools into a concise, source-backed matrix and shortlist recommendation.
 
-**Boundary — what it never does:** TODO
+**Boundary — what it never does:** It never invents unsupported facts, accesses gated systems, scrapes personal data, contacts vendors, purchases software, or changes a workspace.
 
 ## Run this — 60 seconds
 
 1. Codex is open at the repository root.
 2. Paste [`demo/seed-prompt.md`](demo/seed-prompt.md).
-3. Watch for: TODO the one visible thing that proves it worked (a file written, a table printed, a decision with sources)
-4. If nothing visible after 60 seconds, open the fallback: [`demo/output/TODO`](demo/output/)
+3. Watch for: `demo/output/competitive-matrix.md` being written with a comparison table and source links.
+4. If nothing visible after 60 seconds, open the fallback: [`demo/output/competitive-matrix.md`](demo/output/competitive-matrix.md)
 
 ## Show this — 25 seconds
 
-**Result:** TODO what the output is and what a user does with it
+**Result:** A buyer can shortlist a tool, see tradeoffs, and take the evaluation questions into a vendor trial or procurement review.
 
-**Evidence:** TODO where the sources, retrieval dates, and confidence are visible in the output
+**Evidence:** The output has a confidence line, source URLs with retrieval dates, row-level citations through the source list, and explicit limitations.
 
-**Fallback output was produced:** TODO date, time, and how
+**Fallback output was produced:** 2026-08-28 from the official Asana, Atlassian, and ClickUp feature and pricing pages fetched for this repository.
 
 ## Evals — 10 seconds
 
 | Case | Result | Where |
 | --- | --- | --- |
-| Intended | TODO pass/fail in one clause | [`demo/evals.md`](demo/evals.md) |
-| Insufficient evidence | TODO | [`demo/evals.md`](demo/evals.md) |
-| Failure / exclusion | TODO | [`demo/evals.md`](demo/evals.md) |
+| Intended | pass: matrix, sources, confidence, and recommendation are present | [`demo/evals.md`](demo/evals.md) |
+| Insufficient evidence | pass: unsupported research areas are marked as limitations | [`demo/evals.md`](demo/evals.md) |
+| Failure / exclusion | pass: consequential, gated, and personal-data actions are prohibited | [`demo/evals.md`](demo/evals.md) |
 
 ## Close — 5 seconds
 
-**Reusable on:** TODO what other inputs of the same kind this works on unchanged
+**Reusable on:** Any request to compare named project-management tools using public vendor evidence.
 
-**Material limitation:** TODO the honest one
+**Material limitation:** Vendor claims and pricing change, and the skill does not independently test usability, implementation cost, or outcomes.

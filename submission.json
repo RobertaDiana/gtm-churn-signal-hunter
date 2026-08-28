@@ -1,18 +1,18 @@
 {
   "schema_version": 2,
   "team": {
-    "name": "TODO team name",
-    "members": ["TODO member 1"]
+    "name": "GTM Signal Hunter",
+    "members": ["Project team"]
   },
-  "track": "TODO one of: ai-search-optimization | personalized-growth-engines | churn-detection | synthetic-buyer-simulations | plg-automation | multi-agent-orchestration | custom",
-  "problem": "TODO one sentence: who has what GTM problem and what the skill produces",
-  "entry_skill": ".agents/skills/TODO-skill-name/SKILL.md",
+  "track": "custom",
+  "problem": "A B2B SaaS product-marketing lead needs a sourced comparison of project-management tools and receives a buyer-ready competitive matrix.",
+  "entry_skill": ".agents/skills/competitive-matrix/SKILL.md",
   "skills": [
-    { "path": ".agents/skills/TODO-skill-name/SKILL.md", "role": "TODO the one job this skill owns" }
+    { "path": ".agents/skills/competitive-matrix/SKILL.md", "role": "Create a source-backed project-management competitive matrix" }
   ],
   "seed_prompt": "demo/seed-prompt.md",
-  "input": "demo/input/TODO-file",
-  "output": "demo/output/TODO-file",
+  "input": "demo/input/request.md",
+  "output": "demo/output/competitive-matrix.md",
   "evals": "demo/evals.md",
   "run_sheet": "DEMO.md"
 }
