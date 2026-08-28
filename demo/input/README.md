@@ -1,5 +1,5 @@
 # Representative input
 
-The representative request is in [request.md](request.md). It asks for a source-backed, star-rated comparison of five named competitors for a 40-person B2B SaaS company, using six explicit criteria.
+The representative request is in [request.md](request.md). It asks for a source-backed, star-rated competitive analysis of five named competitors using automatic criterion selection.
 
-The request names the comparison criteria explicitly, so the main demo exercises the user-provided-list mode. [automatic-selection-request.md](automatic-selection-request.md) separately exercises the no-list path. [gtm-outbound-platforms.md](gtm-outbound-platforms.md) is the cross-category reusability case. Public vendor pages and retrieval dates are recorded in the fallback output.
+The primary request intentionally omits criteria so the live demo exercises automatic selection. [automatic-selection-request.md](automatic-selection-request.md) remains an additional no-list fixture, and [gtm-outbound-platforms.md](gtm-outbound-platforms.md) is the cross-category reuse case using Apollo.io, SalesOMMO, Clay, and Unify. Public vendor pages and retrieval dates are recorded in the fallback output.

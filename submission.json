@@ -5,10 +5,10 @@
     "members": ["Micu Roberta", "Despina Mihaela"]
   },
   "track": "custom",
-  "problem": "A product-marketing lead at a B2B SaaS company scaling its go-to-market motion needs a verifiable comparison of named competitors and buying criteria and receives a buyer-ready competitive feature matrix.",
+  "problem": "A product-marketing lead at a B2B SaaS company scaling its go-to-market motion needs an evidence-audited analysis of named competitors and public positioning and receives a competitive feature matrix with category patterns, differentiated territory, whitespace evidence, and evidence gaps.",
   "entry_skill": ".agents/skills/competitive-feature-matrix/SKILL.md",
   "skills": [
-    { "path": ".agents/skills/competitive-feature-matrix/SKILL.md", "role": "Create an evidence-audited competitive feature matrix for a GTM buying decision" }
+    { "path": ".agents/skills/competitive-feature-matrix/SKILL.md", "role": "Analyze competitor positioning and capabilities for product marketing" }
   ],
   "seed_prompt": "demo/seed-prompt.md",
   "input": "demo/input/request.md",

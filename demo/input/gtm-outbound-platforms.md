@@ -1,22 +1,14 @@
 # Reusability evaluation input
 
-A product-marketing lead at a B2B SaaS company is evaluating outbound-sales platforms.
+A product-marketing lead at a B2B SaaS company is analyzing public positioning in the GTM outbound-platform category.
 
 Compare these named competitors:
 
-- HubSpot Sales Hub
-- Apollo
-- Outreach
-- Salesloft
-- lemlist
+- Apollo.io
+- SalesOMMO
+- Clay
+- Unify
 
-Use these exact buying criteria, in this order:
+Do not provide a feature list. Select the 4–6 most decision-relevant criteria automatically using the five-dimensional scoring procedure in the skill.
 
-- prospect and account data;
-- outbound sequencing;
-- workflow automation;
-- reporting and analytics;
-- CRM integrations;
-- published pricing and plan limits.
-
-Produce a compact Markdown matrix with Yes / No / Unclear evidence determinations, 1-to-5 buyer-fit stars, a Best for row, CATEGORY PATTERNS, DIFFERENTIATED TERRITORY, POTENTIAL WHITESPACE, INSUFFICIENT EVIDENCE, source URLs with retrieval dates, confidence, and limitations. Use suitable public authoritative sources for this category. Do not treat missing or gated evidence as No.
+Produce a compact Markdown matrix with Yes / No / Unclear evidence determinations, 1-to-5 analytical fit stars, a Publicly emphasized use case row, CATEGORY PATTERNS, DIFFERENTIATED TERRITORY, POTENTIAL WHITESPACE, INSUFFICIENT EVIDENCE, product-marketing implications, source URLs with retrieval dates, confidence, and limitations. Use suitable public authoritative sources for this category. Do not treat missing or gated evidence as No and do not rank competitors or recommend a product.
