@@ -4,14 +4,14 @@ Create a competitive matrix for a 40-person B2B SaaS company choosing a project-
 
 Compare **Asana**, **Jira**, **Linear**, **ClickUp**, and **monday.com** on:
 
-- primary positioning and likely team fit;
-- planning and project views;
+- task management;
+- project management;
+- Agile / Scrum;
 - workflow automation;
-- AI or intelligent assistance;
-- reporting and goals;
-- integrations and extensibility;
-- published entry pricing and important plan limits;
-- the strongest reason to shortlist and the main tradeoff.
+- reporting;
+- integrations and extensibility.
+
+Also include a short positioning, pricing snapshot, strongest shortlist reason, and main tradeoff after the matrix.
 
 Format the main result like the attached reference: put tools in columns, criteria in rows, and use a 1-to-5 `★` score for fit. Include a `Best for` row and a brief score rationale below the table so the stars are auditable.
 
