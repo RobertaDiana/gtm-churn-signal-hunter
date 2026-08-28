@@ -1,15 +1,15 @@
 ---
 name: competitive-feature-matrix
-description: Produces a concise, source-backed competitive feature matrix with evidence classification and observed category patterns. Use when a product marketer, founder, or sales enablement lead needs to compare named tools without treating unclear evidence as a missing capability.
+description: Produces a concise, source-backed competitive feature matrix for a GTM buying decision, with evidence classification, observed category patterns, confidence, and limitations. Use when a product-marketing or sales-enablement user needs to compare named competitors and criteria without treating unclear evidence as a missing capability.
 ---
 
-# Competitive matrix
+# Competitive feature matrix
 
 1. Read the supplied input file. Extract the buyer, decision context, named competitors, comparison criteria, and any required output format. If competitors or criteria are missing, state the gap and ask for them before making a matrix.
 2. Resolve the feature list before researching vendors. If the user supplied a feature list, copy it exactly, preserve its order and wording, and do not add, remove, merge, rename, or silently normalize items. Record that the list was user-provided.
 3. If the feature list is missing, ambiguous, or the user explicitly asks you to select features, generate candidate features that are meaningful for the stated buying decision. Reject features that are vague, purely subjective, authenticated/gated, or unique to one vendor. Select 4–6 features only after scoring every candidate.
 4. Score every candidate feature from 0–2 on each dimension: buyer impact, comparability across products, differentiation potential, public-source verifiability, and specificity/non-overlap. Give one short reason per dimension. Use the total only to rank candidates; do not treat it as a product score. Keep the top 4–6, explain the selection rule, and list up to three excluded features with their scores and exclusion reasons.
-5. Use public, first-party vendor pages where possible. Search for each tool's product, features, pricing, integrations, security, and documentation pages. Prefer pages that directly support the requested claim. Do not use a search-result snippet as evidence.
+5. Use public, first-party sources where possible. Choose source types that fit the category and requested criterion: official product or capability pages, documentation, pricing, comparison tables, security or compliance pages, technical references, public filings, or other authoritative public sources. Do not assume that every competitor has a product, pricing, integrations, or security page. Prefer pages that directly support the requested claim, and do not use a search-result snippet as evidence.
 6. Record the exact source URL and retrieval date for every material row or group of closely related claims. Distinguish vendor-stated facts from your interpretation.
 7. For every feature-by-company cell, record an evidence determination: `Yes` only for a documented positive claim, `No` only for an explicit documented absence or non-availability, and `Unclear` for missing, indirect, inaccessible, login-gated, or ambiguous evidence. Never convert `Unclear` to `No`. Keep the determination auditable beside any 1-to-5 fit star score.
 8. Build a compact Markdown matrix with one row per retained criterion and one column per competitor. When the input asks for visual scoring, use a 1-to-5 star scale (`★`), where each score is an assessment of fit against the stated buyer criteria, not a universal product rating. Add a one-line rationale or evidence note for every scored row. Use `Not verified` when a source does not support a claim, and do not infer that a missing feature is absent.

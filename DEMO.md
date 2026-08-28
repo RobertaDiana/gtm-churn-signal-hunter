@@ -8,9 +8,9 @@ The organizer presents this repository for you, in 2 minutes, without having see
 
 **Track:** custom
 
-**Who has the problem:** A product-marketing or sales-enablement lead at a B2B SaaS company choosing a project-management platform for cross-functional teams.
+**Who has the problem:** A product-marketing lead at a B2B SaaS company scaling its go-to-market motion.
 
-**The job this skill does:** It turns a buyer's requested comparison of named project-management tools into a six-criterion evidence-audited matrix, observed category patterns, and a shortlist recommendation.
+**The job this skill does:** It transforms named competitors and buying criteria into a verifiable competitive feature matrix with auditable assessments, confidence, observed patterns, and limitations.
 
 **Boundary — what it never does:** It never invents unsupported facts, accesses gated systems, scrapes personal data, contacts vendors, purchases software, or changes a workspace.
 
@@ -39,6 +39,6 @@ The organizer presents this repository for you, in 2 minutes, without having see
 
 ## Close — 5 seconds
 
-**Reusable on:** Any request to compare named project-management tools using public vendor evidence; the feature list can be supplied or selected automatically.
+**Reusable on:** Any GTM buying decision with named competitors and comparable criteria; the feature list can be supplied or selected automatically, and sources are chosen for the category rather than assumed.
 
 **Material limitation:** Vendor claims and pricing change, and the skill does not independently test usability, implementation cost, or outcomes.

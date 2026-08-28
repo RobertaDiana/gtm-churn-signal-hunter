@@ -5,10 +5,10 @@
     "members": ["Project team"]
   },
   "track": "custom",
-  "problem": "A B2B SaaS product-marketing lead needs a sourced comparison of project-management tools and receives a buyer-ready competitive matrix.",
+  "problem": "A product-marketing lead at a B2B SaaS company scaling its go-to-market motion needs a verifiable comparison of named competitors and buying criteria and receives a buyer-ready competitive feature matrix.",
   "entry_skill": ".agents/skills/competitive-feature-matrix/SKILL.md",
   "skills": [
-    { "path": ".agents/skills/competitive-feature-matrix/SKILL.md", "role": "Create an evidence-audited project-management competitive feature matrix" }
+    { "path": ".agents/skills/competitive-feature-matrix/SKILL.md", "role": "Create an evidence-audited competitive feature matrix for a GTM buying decision" }
   ],
   "seed_prompt": "demo/seed-prompt.md",
   "input": "demo/input/request.md",
