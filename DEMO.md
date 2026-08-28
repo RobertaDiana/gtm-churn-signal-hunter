@@ -10,7 +10,7 @@ The organizer presents this repository for you, in 2 minutes, without having see
 
 **Who has the problem:** A product-marketing or sales-enablement lead at a B2B SaaS company choosing a project-management platform for cross-functional teams.
 
-**The job this skill does:** It turns a buyer's requested comparison of named project-management tools into a concise, source-backed matrix and shortlist recommendation.
+**The job this skill does:** It turns a buyer's requested comparison of named project-management tools into an evidence-audited matrix, observed category patterns, and a shortlist recommendation.
 
 **Boundary — what it never does:** It never invents unsupported facts, accesses gated systems, scrapes personal data, contacts vendors, purchases software, or changes a workspace.
 
@@ -25,7 +25,7 @@ The organizer presents this repository for you, in 2 minutes, without having see
 
 **Result:** A buyer can shortlist a tool, see tradeoffs, and take the evaluation questions into a vendor trial or procurement review.
 
-**Evidence:** The output has a confidence line, source URLs with retrieval dates, row-level citations through the source list, and explicit limitations.
+**Evidence:** The output has Yes/No/Unclear determinations, the four required evidence sections, source URLs with retrieval dates, score rationales, and explicit limitations.
 
 **Fallback output was produced:** 2026-08-28 from official Asana, Atlassian, Linear, ClickUp, and monday.com feature and pricing pages fetched for this repository.
 

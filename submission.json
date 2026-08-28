@@ -6,9 +6,9 @@
   },
   "track": "custom",
   "problem": "A B2B SaaS product-marketing lead needs a sourced comparison of project-management tools and receives a buyer-ready competitive matrix.",
-  "entry_skill": ".agents/skills/competitive-matrix/SKILL.md",
+  "entry_skill": ".agents/skills/competitive-feature-matrix/SKILL.md",
   "skills": [
-    { "path": ".agents/skills/competitive-matrix/SKILL.md", "role": "Create a source-backed project-management competitive matrix" }
+    { "path": ".agents/skills/competitive-feature-matrix/SKILL.md", "role": "Create an evidence-audited project-management competitive feature matrix" }
   ],
   "seed_prompt": "demo/seed-prompt.md",
   "input": "demo/input/request.md",

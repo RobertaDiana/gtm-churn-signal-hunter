@@ -14,18 +14,47 @@ Automatic selection is only used when the requester omits the list or explicitly
 
 | Capability / criteria | Asana | Jira | Linear | ClickUp | monday.com |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Task management | ★★★★★ | ★★★★☆ | ★★★★☆ | ★★★★★ | ★★★★★ |
-| Project management | ★★★★★ | ★★★★★ | ★★★☆☆ | ★★★★★ | ★★★★★ |
-| Agile / Scrum | ★★★☆☆ | ★★★★★ | ★★★★★ | ★★★★☆ | ★★★☆☆ |
-| Software development | ★★☆☆☆ | ★★★★★ | ★★★★★ | ★★★☆☆ | ★★☆☆☆ |
-| Ease of use | ★★★★★ | ★★☆☆☆ | ★★★★★ | ★★★☆☆ | ★★★★☆ |
-| Customization | ★★★★☆ | ★★★★★ | ★★★☆☆ | ★★★★★ | ★★★★★ |
-| Automation | ★★★★☆ | ★★★★★ | ★★★☆☆ | ★★★★★ | ★★★★☆ |
-| Reporting | ★★★★☆ | ★★★★★ | ★★★☆☆ | ★★★★☆ | ★★★★☆ |
-| Integrations | ★★★★☆ | ★★★★★ | ★★★☆☆ | ★★★★★ | ★★★★☆ |
-| Enterprise scalability | ★★★★☆ | ★★★★★ | ★★★★☆ | ★★★★☆ | ★★★★★ |
-| Pricing simplicity | ★★★☆☆ | ★★☆☆☆ | ★★★★☆ | ★★★★☆ | ★★★☆☆ |
+| Task management | Yes - ★★★★★ | Yes - ★★★★☆ | Yes - ★★★★☆ | Yes - ★★★★★ | Yes - ★★★★★ |
+| Project management | Yes - ★★★★★ | Yes - ★★★★★ | Yes - ★★★☆☆ | Yes - ★★★★★ | Yes - ★★★★★ |
+| Agile / Scrum | Yes - ★★★☆☆ | Yes - ★★★★★ | Yes - ★★★★★ | Yes - ★★★★☆ | Unclear - ★★★☆☆ |
+| Software development | Unclear - ★★☆☆☆ | Yes - ★★★★★ | Yes - ★★★★★ | Unclear - ★★★☆☆ | Unclear - ★★☆☆☆ |
+| Ease of use | Unclear - ★★★★★ | Unclear - ★★☆☆☆ | Unclear - ★★★★★ | Unclear - ★★★☆☆ | Unclear - ★★★★☆ |
+| Customization | Yes - ★★★★☆ | Yes - ★★★★★ | Yes - ★★★☆☆ | Yes - ★★★★★ | Yes - ★★★★★ |
+| Automation | Yes - ★★★★☆ | Yes - ★★★★★ | Unclear - ★★★☆☆ | Yes - ★★★★★ | Yes - ★★★★☆ |
+| Reporting | Yes - ★★★★☆ | Yes - ★★★★★ | Yes - ★★★☆☆ | Yes - ★★★★☆ | Yes - ★★★★☆ |
+| Integrations | Yes - ★★★★☆ | Yes - ★★★★★ | Yes - ★★★☆☆ | Yes - ★★★★★ | Yes - ★★★★☆ |
+| Enterprise scalability | Unclear - ★★★★☆ | Yes - ★★★★★ | Yes - ★★★★☆ | Unclear - ★★★★☆ | Yes - ★★★★★ |
+| Pricing simplicity | Unclear - ★★★☆☆ | Unclear - ★★☆☆☆ | Yes - ★★★★☆ | Yes - ★★★★☆ | Unclear - ★★★☆☆ |
 | **Best for** | Cross-functional teams | Engineering-led teams | Product and software teams | All-in-one teams | Business operations teams |
+
+The evidence labels are the audit trail: `Yes` means documented support, `No` would mean an explicit documented absence, and `Unclear` means the public evidence is missing, indirect, gated, or ambiguous. The stars remain buyer-fit assessments and do not replace the evidence labels.
+
+## CATEGORY PATTERNS
+
+The analyzed sample repeats documented `Yes` evidence for **task management**, **project management**, **customization**, **reporting**, and **integrations** across at least three companies. This describes repetition in this sample only, not universal requirements of the project-management category.
+
+## DIFFERENTIATED TERRITORY
+
+- **Agile / Scrum:** documented `Yes` evidence is concentrated in Jira, Linear, and ClickUp in this sample. Asana is not included in this concentrated group, and monday.com is `Unclear`; we cannot conclude that monday.com lacks the feature.
+- **Software development:** documented `Yes` evidence is concentrated in Jira and Linear. Asana, ClickUp, and monday.com are `Unclear`; we cannot conclude that they lack software-development capabilities.
+- **Enterprise scalability:** documented `Yes` evidence is concentrated in Jira, Linear, and monday.com. Asana and ClickUp are `Unclear`; we cannot conclude that they lack scalable enterprise capabilities.
+
+These are observed evidence territories, not claims of superiority or exclusivity.
+
+## POTENTIAL WHITESPACE
+
+None supported by this sample.
+
+No buyer-relevant feature in this matrix has both at most one documented `Yes`, at least two explicit `No` values, and at least three clear determinations. `Unclear` values are not counted as `No`, so this sample does not support a whitespace claim.
+
+## INSUFFICIENT EVIDENCE
+
+- **Ease of use:** all five determinations are `Unclear`; the sample lacks comparable public usability tests or explicit vendor evidence that defines ease of use.
+- **Pricing simplicity:** only Linear is a documented `Yes`; other cells are `Unclear`. We lack normalized, comparable quotes and complete billing rules for the same team size.
+- **Software development:** three competitors are `Unclear`; their public pages used here do not establish comparable support or absence.
+- **Enterprise scalability:** Asana and ClickUp are `Unclear`; the sample lacks comparable enterprise-scale evidence for those products.
+
+Login-gated pages, indirect marketing claims, and missing feature documentation were not treated as `No`.
 
 ## Published pricing snapshot
 
