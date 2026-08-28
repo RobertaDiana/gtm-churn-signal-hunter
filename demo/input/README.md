@@ -1,3 +1,5 @@
 # Representative input
 
-Replace this file with the smallest input that demonstrates the job, and point `submission.json` → `input` at it. Public data only. For a snapshot of a public page or dataset, add a line with the source URL and retrieval date, either in the file or in a sibling `SOURCES.md`.
+The representative request is in [request.md](request.md). It asks for a source-backed, star-rated comparison of Asana, Jira, Linear, ClickUp, and monday.com for a 40-person B2B SaaS company.
+
+The request names the comparison criteria explicitly, so the demo exercises the user-provided-list mode. Public vendor pages and retrieval dates are recorded in the fallback output.

@@ -27,7 +27,7 @@ The organizer presents this repository for you, in 2 minutes, without having see
 
 **Evidence:** The output has a confidence line, source URLs with retrieval dates, row-level citations through the source list, and explicit limitations.
 
-**Fallback output was produced:** 2026-08-28 from the official Asana, Atlassian, and ClickUp feature and pricing pages fetched for this repository.
+**Fallback output was produced:** 2026-08-28 from official Asana, Atlassian, Linear, ClickUp, and monday.com feature and pricing pages fetched for this repository.
 
 ## Evals — 10 seconds
 

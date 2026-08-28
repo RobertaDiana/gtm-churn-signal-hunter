@@ -1,3 +1,5 @@
 # Fallback output
 
-Replace this file with a genuine result your skill produced during the event from the representative input, and point `submission.json` → `output` at it. Keep the sources, retrieval dates, and limitations the skill wrote. Record in `DEMO.md` when and how it was produced. Never describe it as live.
+The prepared fallback is [competitive-matrix.md](competitive-matrix.md). It contains the reference-style star matrix, pricing snapshot, score rationale, source URLs, retrieval date, recommendation, and limitations.
+
+This is a prepared fallback from official public vendor pages, not a claim that the stage run is live.
