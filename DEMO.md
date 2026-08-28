@@ -18,8 +18,8 @@ The organizer presents this repository for you, in 2 minutes, without having see
 
 1. Codex is open at the repository root.
 2. Paste [`demo/seed-prompt.md`](demo/seed-prompt.md).
-3. Watch for: `demo/output/competitive-matrix.md` being written within 120 seconds with a comparison table and source links.
-4. If nothing visible by 120 seconds, open the fallback: [`demo/output/competitive-matrix.md`](demo/output/competitive-matrix.md)
+3. Watch for: `demo/output/competitive-matrix.md` being created immediately and completed within 90 seconds with a comparison table and source links.
+4. If nothing visible by 90 seconds, open the fallback: [`demo/output/competitive-matrix.md`](demo/output/competitive-matrix.md)
 
 ## Show this — 25 seconds
 
